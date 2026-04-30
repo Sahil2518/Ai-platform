@@ -44,5 +44,5 @@ if __name__ == "__main__":
     # Ensure ANTHROPIC_API_KEY is available or at least notify
     if not os.getenv("ANTHROPIC_API_KEY"):
         print("WARNING: ANTHROPIC_API_KEY is not set. Execution might fail if 'dummy-key-for-sim' is not supported by Instructor.")
-        
+        # For testing purposes, we can set a dummy key
     compile_app(args.prompt, args.output)
