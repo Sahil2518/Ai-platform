@@ -1,0 +1,157 @@
+{
+  "metrics": {
+    "total_runs": 20,
+    "success_count": 20,
+    "failure_count": 0,
+    "total_latency_seconds": 0.004413604736328125,
+    "average_latency_seconds": 0.00022068023681640626,
+    "failures_by_type": {},
+    "cost_simulation": {
+      "total_input_tokens": 11520,
+      "total_output_tokens": 44000,
+      "total_cost_usd": 3.4727999999999977
+    }
+  },
+  "details": [
+    {
+      "id": 1,
+      "type": "realistic",
+      "status": "SUCCESS",
+      "latency": 0.0009012222290039062,
+      "errors": []
+    },
+    {
+      "id": 2,
+      "type": "realistic",
+      "status": "SUCCESS",
+      "latency": 0.0,
+      "errors": []
+    },
+    {
+      "id": 3,
+      "type": "realistic",
+      "status": "SUCCESS",
+      "latency": 0.000507354736328125,
+      "errors": []
+    },
+    {
+      "id": 4,
+      "type": "realistic",
+      "status": "SUCCESS",
+      "latency": 0.0,
+      "errors": []
+    },
+    {
+      "id": 5,
+      "type": "realistic",
+      "status": "SUCCESS",
+      "latency": 0.0,
+      "errors": []
+    },
+    {
+      "id": 6,
+      "type": "realistic",
+      "status": "SUCCESS",
+      "latency": 0.0,
+      "errors": []
+    },
+    {
+      "id": 7,
+      "type": "realistic",
+      "status": "SUCCESS",
+      "latency": 0.0005176067352294922,
+      "errors": []
+    },
+    {
+      "id": 8,
+      "type": "realistic",
+      "status": "SUCCESS",
+      "latency": 0.0,
+      "errors": []
+    },
+    {
+      "id": 9,
+      "type": "realistic",
+      "status": "SUCCESS",
+      "latency": 0.0005152225494384766,
+      "errors": []
+    },
+    {
+      "id": 10,
+      "type": "realistic",
+      "status": "SUCCESS",
+      "latency": 0.0,
+      "errors": []
+    },
+    {
+      "id": 11,
+      "type": "edge_vague",
+      "status": "SUCCESS",
+      "latency": 0.0005159378051757812,
+      "errors": []
+    },
+    {
+      "id": 12,
+      "type": "edge_vague",
+      "status": "SUCCESS",
+      "latency": 0.0,
+      "errors": []
+    },
+    {
+      "id": 13,
+      "type": "edge_vague",
+      "status": "SUCCESS",
+      "latency": 0.0005047321319580078,
+      "errors": []
+    },
+    {
+      "id": 14,
+      "type": "edge_vague",
+      "status": "SUCCESS",
+      "latency": 0.0,
+      "errors": []
+    },
+    {
+      "id": 15,
+      "type": "edge_conflicting",
+      "status": "SUCCESS",
+      "latency": 0.0004456043243408203,
+      "errors": []
+    },
+    {
+      "id": 16,
+      "type": "edge_conflicting",
+      "status": "SUCCESS",
+      "latency": 0.0,
+      "errors": []
+    },
+    {
+      "id": 17,
+      "type": "edge_conflicting",
+      "status": "SUCCESS",
+      "latency": 0.0,
+      "errors": []
+    },
+    {
+      "id": 18,
+      "type": "edge_incomplete",
+      "status": "SUCCESS",
+      "latency": 0.0005059242248535156,
+      "errors": []
+    },
+    {
+      "id": 19,
+      "type": "edge_incomplete",
+      "status": "SUCCESS",
+      "latency": 0.0,
+      "errors": []
+    },
+    {
+      "id": 20,
+      "type": "edge_incomplete",
+      "status": "SUCCESS",
+      "latency": 0.0,
+      "errors": []
+    }
+  ]
+}

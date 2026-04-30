@@ -1,0 +1,127 @@
+{
+  "app_name": "Cloud CRM",
+  "database": [
+    {
+      "name": "contacts",
+      "columns": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "is_primary_key": true,
+          "is_nullable": false,
+          "is_unique": false
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "is_primary_key": false,
+          "is_nullable": false,
+          "is_unique": false
+        },
+        {
+          "name": "email",
+          "type": "string",
+          "is_primary_key": false,
+          "is_nullable": false,
+          "is_unique": false
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "api": [
+    {
+      "path": "/api/contacts",
+      "method": "GET",
+      "summary": "List all contacts",
+      "requires_auth": true,
+      "allowed_roles": [
+        "admin",
+        "sales"
+      ],
+      "request_schema": null,
+      "response_schema": {
+        "type": "array",
+        "items": {
+          "type": "object"
+        }
+      },
+      "interacts_with_tables": [
+        "contacts"
+      ]
+    },
+    {
+      "path": "/api/contacts",
+      "method": "POST",
+      "summary": "Create a new contact",
+      "requires_auth": true,
+      "allowed_roles": [
+        "admin",
+        "sales"
+      ],
+      "request_schema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string"
+          }
+        }
+      },
+      "response_schema": {
+        "type": "object"
+      },
+      "interacts_with_tables": [
+        "contacts"
+      ]
+    }
+  ],
+  "ui": [
+    {
+      "path": "/dashboard",
+      "title": "CRM Dashboard",
+      "accessible_by_roles": [
+        "admin",
+        "sales"
+      ],
+      "layout": [
+        {
+          "id": "contact_table",
+          "type": "table",
+          "props": {
+            "columns": [
+              "name",
+              "email"
+            ]
+          },
+          "data_source_api": "/api/contacts",
+          "children": []
+        }
+      ]
+    }
+  ],
+  "auth": {
+    "roles": [
+      {
+        "name": "admin",
+        "inherits_from": null,
+        "permissions": [
+          "read_contacts",
+          "write_contacts",
+          "view_analytics"
+        ]
+      },
+      {
+        "name": "sales",
+        "inherits_from": null,
+        "permissions": [
+          "read_contacts",
+          "write_contacts"
+        ]
+      }
+    ],
+    "default_role": "sales"
+  }
+}
